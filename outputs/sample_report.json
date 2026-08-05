@@ -1,0 +1,22 @@
+[
+  {
+    "feature": "sell_price",
+    "window_start": "2024-08-27",
+    "window_end": "2025-02-03",
+    "js_divergence": 0.1111,
+    "l_inf_distance": 0.1492,
+    "top_slice_col": "cat_id",
+    "top_slice_value": "HOBBIES",
+    "top_slice_score": 0.07441,
+    "calendar_context": [
+      "calendar event 'PromoEvent' occurred within the drift window",
+      "snap_TX was active on 58% of days in this window",
+      "snap_WI was active on 53% of days in this window"
+    ],
+    "narrative": "Drift detected in 'sell_price' between 2024-08-27 and 2025-02-03 (JS divergence=0.1111, L-inf distance=0.1492). Root-cause analysis localizes the drift primarily to cat_id = 'HOBBIES' (32.5% of the current window, contribution score 0.07441). A secondary contributor is dept_id = 'HOBBIES_2' (score 0.07441). This window coincides with: calendar event 'PromoEvent' occurred within the drift window; snap_TX was active on 58% of days in this window; snap_WI was active on 53% of days in this window.",
+    "recommended_actions": [
+      "Likely a demand/pricing effect tied to the identified calendar event(s) rather than a data quality issue -- verify against marketing/promo calendar before retraining.",
+      "Prioritize investigation/monitoring on cat_id = 'HOBBIES'; consider a localized model recalibration or feature-weight adjustment scoped to this slice rather than a full model retrain."
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+drift_type,detection_rate,rca_accuracy,mean_time_to_insight_sec,n_trials
+gradual,80.0,80.0,0.12414,5
+intermittent,0.0,0.0,0.03862,5
+sudden,100.0,100.0,0.14624,5

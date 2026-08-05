@@ -1,0 +1,16 @@
+drift_type,ground_truth_slice_col,ground_truth_slice_value,target_col,detected,rca_correct,time_to_insight_sec,n_reports_generated,trial
+sudden,state_id,TX,sell_price,True,True,0.1546,1,0
+sudden,cat_id,HOUSEHOLD,sell_price,True,True,0.1461,1,1
+sudden,cat_id,FOODS,sell_price,True,True,0.1443,1,2
+sudden,cat_id,HOUSEHOLD,sell_price,True,True,0.1423,1,3
+sudden,cat_id,HOBBIES,sell_price,True,True,0.1439,1,4
+gradual,state_id,TX,sales,True,True,0.1421,1,0
+gradual,cat_id,HOUSEHOLD,sales,True,True,0.1426,1,1
+gradual,cat_id,FOODS,sales,True,True,0.1477,1,2
+gradual,cat_id,HOUSEHOLD,sales,True,True,0.1542,1,3
+gradual,cat_id,HOBBIES,sales,False,False,0.0341,0,4
+intermittent,item_id,FOODS_1_000,sales,False,False,0.0424,0,0
+intermittent,item_id,FOODS_1_000,sales,False,False,0.0402,0,1
+intermittent,item_id,FOODS_1_000,sales,False,False,0.037,0,2
+intermittent,item_id,FOODS_1_000,sales,False,False,0.0378,0,3
+intermittent,item_id,FOODS_1_000,sales,False,False,0.0357,0,4
